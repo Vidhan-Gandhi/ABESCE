@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <p id="adi"></p>
+  <script>
+    const student = {
+      name: "mohan",
+      class: "IT",
+      rollno: 32
+    };
+    const student2 = {
+      name: "rohan",
+      class: "IT",
+      rollno: 33
+    };
+    const student3 = {
+      name: "rahul",
+      class: "IT",
+      rollno: 8
+    };
+    const student4 = {
+      name: "harsh",
+      class: "IT",
+      rollno: 31
+    };
+    const student5 = {
+      name: "tanay",
+      class: "IT",
+      rollno: 76
+    };
+
+    document.getElementById("adi").innerHTML =
+      student.name + " | " + student.class + " | " + student.rollno;
+  </script>
+
+  <div id="card1" style="height:50px; width:200px; border:1px solid black;"></div>
+
+  <script>
+    document.getElementById("card1").innerHTML =
+      student2.name + " | " + student2.class + " | " + student2.rollno;
+    document.getElementById("card1").innerHTML =
+      student3.name+ " | " + student3.class+" | " + student3.rollno;
+    document.getElementById("card1").innerHTML =
+      student4.name + " | " + student4.class + " | " + student4.rollno;
+  </script>
+</body>
+</html>

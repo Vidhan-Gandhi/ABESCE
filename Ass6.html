@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Counter</title>
+  <style>
+    #card {
+      border: 5px solid red;
+      height: 400px;
+      width: 400px;
+      background-color: greenyellow;
+      display: flex;
+      flex-direction: column; 
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+    }
+    .btns {
+      display: flex;
+      justify-content: space-between;
+      width: 100%;
+      padding: 0 20px;
+    }
+    button {
+      padding: 10px 20px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    #count {
+      font-size: 24px;
+      font-weight: bold;
+    }
+    #partu{
+        background-color: aqua;
+        border:5px solid rebeccapurple
+    }
+    #partd{
+        border:5px solid palevioletred
+    }
+  </style>
+</head>
+<body>
+  <div id="card">
+    <p id="count">0</p> 
+    <div class="btns">
+      <button id="pluss" onclick="add()">Plus</button>
+      <button id="minus" onclick="subtract()">Minus</button>
+    </div>
+  </div>
+  <div id="card">
+    <div id="partu">
+        <img src="logo.png">
+    </div>
+    <div id="partd">
+        <button onclick="hide()">HIDE</button>
+    </div>
+  </div>
+  <div id="card">
+  <div id="up">
+    <img id="upImg" src="logo.png">
+  </div>
+  <div id="dn">
+    <button onclick="change()">change</button>
+  </div>
+</div>
+
+
+  <script>
+    let count = 0;
+
+    function updateDisplay() {
+      document.getElementById("count").innerText = count;
+    }
+
+    function add() {
+      count++;
+      updateDisplay();
+    }
+
+    function subtract() {
+      count--;
+      updateDisplay();
+    }
+    function hide()
+    {
+        document.getElementById("partu").style.display="none";
+    }
+   function change() {
+  document.getElementById("upImg").src = "plus.png";
+}
+
+  </script>
+</body>
+</html>
