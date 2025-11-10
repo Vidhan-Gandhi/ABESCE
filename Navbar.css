@@ -1,0 +1,42 @@
+.navbar {
+  position: fixed;          /* 🧭 Keeps navbar at top while scrolling */
+  top: 0;                   /* Aligns it to the very top */
+  left: 0;
+  width: 100%;              /* Stretches across the screen */
+  background-color: #333;
+  color: white;
+  display: flex;
+  justify-content: space-between; /* Keeps logo left, links right */
+  align-items: center;
+  padding: 10px 30px;
+  z-index: 1000;            /* Ensures it stays above other elements */
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: yellow;
+}
+
+/* Optional: to prevent your content from hiding behind the navbar */
+body {
+  margin: 0;
+  padding-top: 60px; /* Adjust based on navbar height */
+}
